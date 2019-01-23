@@ -8,7 +8,7 @@ Setting up Mongodb replica sets locally(2 mongo nodes):
  ```var cfg = {
 	"_id" : "rs",
 	"version" : 1,
-        "protocolVersion": 1;
+	"protocolVersion": 1,
 	"members" : [
 		{
 			"_id" : 0,
