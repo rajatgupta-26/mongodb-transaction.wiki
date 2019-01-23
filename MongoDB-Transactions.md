@@ -21,12 +21,15 @@ Setting up Mongodb replica sets locally(2 mongo nodes):
 			"priority" : 6
 		}
 	]
-   }```
+   }
+```
 
 Once config is set start your replica set using following commands
-``` rs.initiate(cfg, { force: true });
-    rs.reconfig(cfg, { force: true }); ```
+```rs.initiate(cfg, { force: true })```
+```rs.reconfig(cfg, { force: true })```
 
-To test your replica sets type ``` rs.status()``
+To test your replica sets type 
+``` rs.status() ```
 
-Now you can connect to your mongoDb replicaSet using ```mongodb://127.0.0.1:27017,127.0.0.1:27018/test?replicaSet=rs``` uri.
+Now you can connect to your mongoDb replicaSet using 
+```mongodb://127.0.0.1:27017,127.0.0.1:27018/test?replicaSet=rs``` uri.
